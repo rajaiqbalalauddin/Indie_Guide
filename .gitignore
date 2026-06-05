@@ -1,0 +1,34 @@
+# Flutter/Dart
+indie_guide/.dart_tool/
+indie_guide/.packages
+indie_guide/build/
+indie_guide/.flutter-plugins
+indie_guide/.flutter-plugins-dependencies
+indie_guide/android/local.properties
+indie_guide/ios/Flutter/ephemeral/
+indie_guide/ios/Flutter/Generated.xcconfig
+indie_guide/ios/Flutter/flutter_export_environment.sh
+indie_guide/ios/Runner/GeneratedPluginRegistrant.*
+indie_guide/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java
+*.iml
+*.lock
+
+# Node (Phone app layout design)
+Phone app layout design/node_modules/
+Phone app layout design/dist/
+Phone app layout design/.vite/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Claude Code / Agents
+.claude/
+.agents/
+skills-lock.json
+
+# OS
+.DS_Store
+Thumbs.db

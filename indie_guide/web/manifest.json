@@ -1,0 +1,9 @@
+{
+  "name": "IndieGuide",
+  "short_name": "IndieGuide",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#7C3AED",
+  "theme_color": "#7C3AED",
+  "description": "The Indie Game Dev Expert System"
+}

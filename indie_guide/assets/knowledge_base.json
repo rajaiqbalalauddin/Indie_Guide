@@ -1,0 +1,412 @@
+{
+  "facts_schema": {
+    "experience": ["beginner", "intermediate"],
+    "team_size": ["solo", "small_team"],
+    "budget": ["limited", "moderate", "sufficient"],
+    "target_platform": ["low_end_mobile", "pc", "console"],
+    "genre": ["2d_platformer", "sandbox", "rpg", "shooter", "action", "puzzle", "other"],
+    "mvp_defined": ["yes", "no"],
+    "art_style": ["pixel_art", "hand_drawn", "3d_stylized", "realistic"],
+    "timeline": ["short", "medium", "long"],
+    "symptom": ["frame_loop_lagging", "memory_spike_on_level_load", "none"],
+    "resource_usage": ["gpu_high", "cpu_high", "unknown"]
+  },
+  "questions": [
+    {
+      "id": "genre",
+      "question": "What genre best describes your game?",
+      "category": "Genre",
+      "icon": "sports_esports",
+      "choices": [
+        { "id": "genre_rpg", "value": "rpg", "label": "RPG", "desc": "Rich story & character growth", "icon": "auto_stories" },
+        { "id": "genre_shooter", "value": "shooter", "label": "FPS / Shooter", "desc": "Fast-paced combat action", "icon": "gps_fixed" },
+        { "id": "genre_action", "value": "action", "label": "Action", "desc": "High-energy combat gameplay", "icon": "flash_on" },
+        { "id": "genre_platformer", "value": "2d_platformer", "label": "Platformer", "desc": "Jump & traverse the world", "icon": "swap_calls" },
+        { "id": "genre_sandbox", "value": "sandbox", "label": "Sandbox", "desc": "Open-ended creative freedom", "icon": "terrain" },
+        { "id": "genre_puzzle", "value": "puzzle", "label": "Puzzle", "desc": "Brain-teasing challenges", "icon": "extension" }
+      ]
+    },
+    {
+      "id": "experience",
+      "question": "How experienced are you in game development?",
+      "category": "Experience",
+      "icon": "school",
+      "choices": [
+        { "id": "exp_beginner", "value": "beginner", "label": "Beginner", "desc": "New to game development", "icon": "child_care" },
+        { "id": "exp_intermediate", "value": "intermediate", "label": "Intermediate", "desc": "Some projects under my belt", "icon": "engineering" },
+        { "id": "exp_student", "value": "beginner", "label": "Student", "desc": "Currently studying game dev", "icon": "school" },
+        { "id": "exp_hobbyist", "value": "intermediate", "label": "Hobbyist", "desc": "Self-taught with experience", "icon": "handyman" }
+      ]
+    },
+    {
+      "id": "team_size",
+      "question": "How big is your development team?",
+      "category": "Team",
+      "icon": "groups",
+      "choices": [
+        { "id": "team_solo", "value": "solo", "label": "Solo", "desc": "Working alone on the project", "icon": "person" },
+        { "id": "team_duo", "value": "solo", "label": "Duo", "desc": "Just me and a partner", "icon": "people" },
+        { "id": "team_small", "value": "small_team", "label": "Small Team", "desc": "2\u20135 team members", "icon": "group" },
+        { "id": "team_studio", "value": "small_team", "label": "Studio", "desc": "Small indie studio", "icon": "business" }
+      ]
+    },
+    {
+      "id": "target_platform",
+      "question": "Which platform are you targeting?",
+      "category": "Platform",
+      "icon": "devices",
+      "choices": [
+        { "id": "plat_mobile", "value": "low_end_mobile", "label": "Mobile", "desc": "iOS / Android devices", "icon": "phone_android" },
+        { "id": "plat_pc", "value": "pc", "label": "PC", "desc": "Windows, Mac, or Linux", "icon": "computer" },
+        { "id": "plat_console", "value": "console", "label": "Console", "desc": "PlayStation, Xbox, Switch", "icon": "videogame_asset" },
+        { "id": "plat_web", "value": "pc", "label": "Web / HTML5", "desc": "Browser-based game", "icon": "language" }
+      ]
+    },
+    {
+      "id": "budget",
+      "question": "What is your project budget?",
+      "category": "Budget",
+      "icon": "account_balance_wallet",
+      "choices": [
+        { "id": "budget_limited", "value": "limited", "label": "Shoestring", "desc": "Little to no budget ($0\u2013$500)", "icon": "money_off" },
+        { "id": "budget_moderate", "value": "moderate", "label": "Moderate", "desc": "Some funds available ($500\u2013$5k)", "icon": "savings" },
+        { "id": "budget_sufficient", "value": "sufficient", "label": "Well-Funded", "desc": "Comfortable budget ($5k+)", "icon": "paid" },
+        { "id": "budget_free_only", "value": "limited", "label": "Free Tools Only", "desc": "Only using free/open-source", "icon": "volunteer_activism" }
+      ]
+    },
+    {
+      "id": "mvp_defined",
+      "question": "Have you defined your Minimum Viable Product (MVP)?",
+      "category": "Planning",
+      "icon": "task_alt",
+      "choices": [
+        { "id": "mvp_yes", "value": "yes", "label": "Yes", "desc": "I have a clear scope and milestones", "icon": "check_circle" },
+        { "id": "mvp_no", "value": "no", "label": "Not Yet", "desc": "Still figuring out the scope", "icon": "help_outline" },
+        { "id": "mvp_partial", "value": "no", "label": "Partially", "desc": "Some ideas but nothing concrete", "icon": "pending" },
+        { "id": "mvp_what", "value": "no", "label": "What's an MVP?", "desc": "I'm not sure what that means", "icon": "quiz" }
+      ]
+    },
+    {
+      "id": "art_style",
+      "question": "What visual style are you going for?",
+      "category": "Art Style",
+      "icon": "palette",
+      "choices": [
+        { "id": "art_pixel", "value": "pixel_art", "label": "Pixel Art", "desc": "Retro, nostalgic aesthetic", "icon": "grid_on" },
+        { "id": "art_hand", "value": "hand_drawn", "label": "Hand-Drawn", "desc": "Artistic, illustrative look", "icon": "brush" },
+        { "id": "art_3d", "value": "3d_stylized", "label": "3D Stylized", "desc": "Stylized 3D characters & worlds", "icon": "view_in_ar" },
+        { "id": "art_realistic", "value": "realistic", "label": "Realistic", "desc": "Photorealistic graphics", "icon": "camera" }
+      ]
+    },
+    {
+      "id": "timeline",
+      "question": "What is your development timeline?",
+      "category": "Timeline",
+      "icon": "schedule",
+      "choices": [
+        { "id": "time_short", "value": "short", "label": "Game Jam", "desc": "Under 1 month (rapid prototype)", "icon": "timer" },
+        { "id": "time_medium", "value": "medium", "label": "Semester", "desc": "1\u20136 months of development", "icon": "date_range" },
+        { "id": "time_long", "value": "long", "label": "Long-Term", "desc": "6+ months, steady progress", "icon": "event_note" },
+        { "id": "time_flexible", "value": "long", "label": "No Deadline", "desc": "Working at my own pace", "icon": "all_inclusive" }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "R-SCO-01",
+      "module": "scope_planning",
+      "priority": 1,
+      "if": { "mvp_defined": "no" },
+      "then": { "scope_warning": "Define your MVP first. Break the project into independent modules (character movement \u2192 interaction \u2192 environment \u2192 UI) before writing production code.", "zone": "red" },
+      "why": "Scope creep is the #1 cause of indie project failure. Without a clear MVP, you risk building features nobody needs. Start small: character movement first, then expand."
+    },
+    {
+      "id": "R-SCO-02",
+      "module": "scope_planning",
+      "priority": 1,
+      "if": { "mvp_defined": "yes" },
+      "then": { "scope_advice": "Great start! Plan each module separately \u2014 character, environment, graphics \u2014 because each is its own domain. Keep your MVP lean and iterate.", "zone": "green" },
+      "why": "Having a defined MVP shows discipline. Now focus on modular planning to keep things manageable."
+    },
+    {
+      "id": "R-SCO-03",
+      "module": "scope_planning",
+      "priority": 1,
+      "if": { "mvp_defined": "no", "timeline": "short" },
+      "then": { "scope_urgency": "With a game jam timeline and no MVP, you need to define scope TODAY. Pick ONE core mechanic and build only that. Cut everything else.", "zone": "red" },
+      "why": "Game jams with undefined scope almost always result in abandoned projects. Ruthless prioritization is key."
+    },
+    {
+      "id": "R-SCO-04",
+      "module": "scope_planning",
+      "priority": 1,
+      "if": { "team_size": "solo", "timeline": "short" },
+      "then": { "scope_solo_warning": "Solo development on a tight timeline demands extreme focus. Limit your game to 1 level, 1 mechanic, and placeholder art. Polish only what's essential.", "zone": "yellow" },
+      "why": "Solo devs on tight deadlines tend to overscope. Better to ship something small and complete than something large and broken."
+    },
+    {
+      "id": "R-ENG-01",
+      "module": "engine_setup",
+      "priority": 2,
+      "if": { "experience": "beginner", "team_size": "solo", "budget": "limited" },
+      "then": { "recommended_engine": "Unity (2D, Mobile)", "language": "C#", "zone": "green" },
+      "why": "Beginner-friendly, flexible for mobile, largest indie community. Most engines use C#. Unity gives beginners more control over the game."
+    },
+    {
+      "id": "R-ENG-02",
+      "module": "engine_setup",
+      "priority": 2,
+      "if": { "experience": "beginner", "target_platform": "low_end_mobile" },
+      "then": { "recommended_engine": "Unity (2D, Mobile)", "language": "C#", "zone": "green" },
+      "why": "Unity is more flexible for mobile apps and gives beginners more control. Students usually use Unity."
+    },
+    {
+      "id": "R-ENG-03",
+      "module": "engine_setup",
+      "priority": 2,
+      "if": { "genre": "2d_platformer", "budget": "limited" },
+      "then": { "recommended_engine": "Godot", "language": "GDScript", "zone": "green" },
+      "why": "Open-source, no licensing cost, strong for pure 2D projects. Perfect for budget-conscious platformer development."
+    },
+    {
+      "id": "R-ENG-04",
+      "module": "engine_setup",
+      "priority": 2,
+      "if": { "target_platform": "pc", "experience": "intermediate" },
+      "then": { "recommended_engine": "Unreal Engine", "language": "C++", "zone": "yellow" },
+      "why": "Better graphics engine for high fidelity, but heavier and steeper learning curve. Industry usually uses Unreal."
+    },
+    {
+      "id": "R-ENG-05",
+      "module": "engine_setup",
+      "priority": 2,
+      "if": { "experience": "beginner" },
+      "then": { "recommended_engine": "Unity", "language": "C#", "zone": "green" },
+      "why": "Students usually use Unity. It is more flexible for mobile and gives beginners more control over the game."
+    },
+    {
+      "id": "R-ENG-06",
+      "module": "engine_setup",
+      "priority": 2,
+      "if": { "experience": "intermediate", "target_platform": "console" },
+      "then": { "recommended_engine": "Unreal Engine", "language": "C++ / Blueprints", "zone": "yellow" },
+      "why": "Unreal has a better graphics engine suited for console-quality output, though it is heavier."
+    },
+    {
+      "id": "R-ENG-07",
+      "module": "engine_setup",
+      "priority": 2,
+      "if": { "genre": "puzzle", "budget": "limited" },
+      "then": { "recommended_engine": "Godot", "language": "GDScript", "zone": "green" },
+      "why": "Godot is lightweight, free, and perfect for 2D puzzle games. Its node system makes puzzle logic clean and modular."
+    },
+    {
+      "id": "R-ENG-08",
+      "module": "engine_setup",
+      "priority": 2,
+      "if": { "genre": "sandbox", "experience": "intermediate" },
+      "then": { "recommended_engine": "Unity", "language": "C#", "zone": "yellow" },
+      "why": "Sandbox games need flexible architecture. Unity's component system works well, but building sandbox systems requires intermediate knowledge of data structures and procedural generation."
+    },
+    {
+      "id": "R-ENG-09",
+      "module": "engine_setup",
+      "priority": 2,
+      "if": { "art_style": "realistic", "target_platform": "pc" },
+      "then": { "recommended_engine": "Unreal Engine 5", "language": "C++ / Blueprints", "rendering_note": "Use Nanite for geometry and Lumen for lighting to achieve realistic visuals without manual LOD setup.", "zone": "yellow" },
+      "why": "Unreal Engine 5's Nanite and Lumen systems are industry-leading for realistic rendering. However, they require a capable PC for development."
+    },
+    {
+      "id": "R-ENG-10",
+      "module": "engine_setup",
+      "priority": 2,
+      "if": { "art_style": "pixel_art" },
+      "then": { "recommended_engine": "Godot or Unity (2D mode)", "rendering_note": "Use nearest-neighbor filtering, integer scaling, and a pixel-perfect camera. Avoid sub-pixel movement.", "zone": "green" },
+      "why": "Pixel art games need crisp rendering without blurring. Both Godot and Unity handle pixel-perfect rendering well with the right settings."
+    },
+    {
+      "id": "R-PERF-01",
+      "module": "performance_troubleshooting",
+      "priority": 3,
+      "if": { "target_platform": "low_end_mobile" },
+      "then": { "graphics_quality": "Low", "target_fps": "\u226512 FPS minimum, target 30 FPS", "advice": "Reduce polygon count, disable post-processing, cap frame rate, lower texture resolution. Use texture atlases to minimize draw calls.", "zone": "yellow" },
+      "why": "Higher graphics need to render more frames and overload the CPU. Mobile devices have thermal throttling that degrades performance over time."
+    },
+    {
+      "id": "R-PERF-02",
+      "module": "performance_troubleshooting",
+      "priority": 3,
+      "if": { "target_platform": "low_end_mobile", "art_style": "realistic" },
+      "then": { "performance_warning": "Realistic graphics on mobile is extremely challenging. Consider switching to stylized or pixel art, or target only flagship devices.", "zone": "red" },
+      "why": "Realistic rendering requires significant GPU power that most mobile devices cannot sustain. This combination almost always leads to poor user experience."
+    },
+    {
+      "id": "R-PERF-03",
+      "module": "performance_troubleshooting",
+      "priority": 3,
+      "if": { "target_platform": "pc" },
+      "then": { "graphics_quality": "Medium-High", "advice": "PC has more headroom \u2014 enable post-processing but profile regularly. Implement graphics settings so players can adjust quality.", "zone": "green" },
+      "why": "PC hardware is generally more capable, but profiling is still essential. Always provide quality options."
+    },
+    {
+      "id": "R-PERF-04",
+      "module": "performance_troubleshooting",
+      "priority": 3,
+      "if": { "target_platform": "console" },
+      "then": { "graphics_quality": "High", "advice": "Console hardware is fixed \u2014 optimize for the specific hardware. Target 30 or 60 FPS consistently. Use platform-specific profiling tools.", "zone": "yellow" },
+      "why": "Console certification requires stable frame rates. Unlike PC, you can't ask players to lower settings."
+    },
+    {
+      "id": "R-MECH-01",
+      "module": "mechanics_narrative",
+      "priority": 4,
+      "if": { "genre": "rpg" },
+      "then": { "npc_logic": "Use rule-based behaviour trees (patrol \u2192 detect \u2192 chase \u2192 attack).", "dialogue_advice": "Add a skip button. Don't put puzzle hints or essential clues in skippable dialogue \u2014 use environmental cues or persistent UI instead.", "zone": "green" },
+      "why": "NPC behaviour is really rule-dependent because it doesn't roam freely and only needs to do its function. Rule-based behaviour trees suit beginners."
+    },
+    {
+      "id": "R-MECH-02",
+      "module": "mechanics_narrative",
+      "priority": 4,
+      "if": { "genre": "sandbox" },
+      "then": { "npc_logic": "NPC rule constraints are lower priority. Focus on player-driven interaction systems and emergent gameplay.", "dialogue_advice": "Sandbox games thrive on player agency. Build modular interaction systems that combine in unexpected ways.", "zone": "green" },
+      "why": "A sandbox game is less rule-dependent because it has no fixed goal. Focus shifts to player agency and emergent behaviour."
+    },
+    {
+      "id": "R-MECH-03",
+      "module": "mechanics_narrative",
+      "priority": 4,
+      "if": { "genre": "shooter" },
+      "then": { "npc_logic": "Use rule-based AI with state machines for enemy behaviour.", "combat_advice": "Focus on responsive hit detection, weapon balancing, and satisfying audio/visual feedback on hits.", "zone": "green" },
+      "why": "Shooter games need precise, predictable enemy behaviour that responds to player actions."
+    },
+    {
+      "id": "R-MECH-04",
+      "module": "mechanics_narrative",
+      "priority": 4,
+      "if": { "genre": "2d_platformer" },
+      "then": { "movement_advice": "Master jump feel \u2014 coyote time, input buffering, and variable jump height. Design levels with increasing difficulty curves.", "zone": "green" },
+      "why": "Platformers live or die by movement feel. Get the core jump mechanic right before building levels."
+    },
+    {
+      "id": "R-MECH-05",
+      "module": "mechanics_narrative",
+      "priority": 4,
+      "if": { "genre": "action" },
+      "then": { "combat_advice": "Focus on responsive, fluid controls. Design enemy patterns with variety. Add combo systems, hit-stop, screen shake, and visual feedback.", "zone": "green" },
+      "why": "Action games rely on tight, responsive controls and satisfying combat feedback loops (game juice)."
+    },
+    {
+      "id": "R-MECH-06",
+      "module": "mechanics_narrative",
+      "priority": 4,
+      "if": { "genre": "puzzle" },
+      "then": { "design_advice": "Introduce one mechanic at a time. Each puzzle should teach before it tests. Use visual/audio cues to guide the player without explicit tutorials.", "zone": "green" },
+      "why": "Good puzzle design follows a teach-test-twist pattern. Players should feel clever, not confused."
+    },
+    {
+      "id": "R-MECH-07",
+      "module": "mechanics_narrative",
+      "priority": 4,
+      "if": { "genre": "rpg", "experience": "beginner" },
+      "then": { "rpg_beginner_advice": "Start with a simple combat system (turn-based is easiest). Don't build a dialogue tree editor from scratch \u2014 use tools like Yarn Spinner or Ink.", "zone": "yellow" },
+      "why": "RPGs have the most systems to build. Beginners often get lost trying to build everything from scratch. Use existing tools for dialogue and focus on core gameplay."
+    },
+    {
+      "id": "R-ASSET-01",
+      "module": "asset_visual",
+      "priority": 4,
+      "if": { "team_size": "solo", "experience": "beginner" },
+      "then": { "art_advice": "Start from reference images and pick a small, consistent art style. Consider free asset packs (Kenney, OpenGameArt, itch.io) to prototype quickly.", "zone": "green" },
+      "why": "Solo beginners should not try to create all assets from scratch. Use references and keep a consistent style."
+    },
+    {
+      "id": "R-ASSET-02",
+      "module": "asset_visual",
+      "priority": 4,
+      "if": { "art_style": "pixel_art", "budget": "limited" },
+      "then": { "art_advice": "Pixel art is the most budget-friendly style. Use Aseprite ($20) or free alternatives like LibreSprite. Start with a small palette (8\u201316 colors) for consistency.", "zone": "green" },
+      "why": "Pixel art has a low barrier to entry and a thriving free resource community. Limiting palette size forces visual consistency."
+    },
+    {
+      "id": "R-ASSET-03",
+      "module": "asset_visual",
+      "priority": 4,
+      "if": { "art_style": "hand_drawn", "team_size": "solo" },
+      "then": { "art_warning": "Hand-drawn art is time-intensive for a solo developer. Consider a simpler sketch style or partner with an artist. Each frame of animation must be drawn individually.", "zone": "yellow" },
+      "why": "Hand-drawn games like Cuphead took years of art production. Solo devs should scope their art ambitions realistically."
+    },
+    {
+      "id": "R-ASSET-04",
+      "module": "asset_visual",
+      "priority": 4,
+      "if": { "art_style": "realistic", "budget": "limited" },
+      "then": { "art_warning": "Realistic art assets are expensive to produce. Consider using Megascans (free with Unreal) or switching to a stylized look that's more forgiving of imperfections.", "zone": "red" },
+      "why": "Realistic art requires expensive software, high-quality textures, and significant artistic skill. It's the hardest style to do well on a budget."
+    },
+    {
+      "id": "R-ASSET-05",
+      "module": "asset_visual",
+      "priority": 4,
+      "if": { "art_style": "3d_stylized" },
+      "then": { "art_advice": "Stylized 3D is forgiving and expressive. Use Blender (free) for modeling. Low-poly stylized art can look great with good color choices and simple shapes.", "zone": "green" },
+      "why": "Stylized 3D art doesn't need to look photorealistic, so imperfections become part of the charm. Blender is free and industry-capable."
+    },
+    {
+      "id": "R-TIME-01",
+      "module": "timeline_planning",
+      "priority": 2,
+      "if": { "timeline": "short", "genre": "rpg" },
+      "then": { "timeline_warning": "RPGs require extensive content (story, quests, characters, items). A game jam timeline is extremely tight for this genre. Consider a single-room RPG or visual novel instead.", "zone": "red" },
+      "why": "RPGs have the highest content requirements of any genre. Attempting a full RPG in under a month almost always fails."
+    },
+    {
+      "id": "R-TIME-02",
+      "module": "timeline_planning",
+      "priority": 2,
+      "if": { "timeline": "short", "experience": "beginner" },
+      "then": { "timeline_advice": "For a game jam as a beginner, pick a simple genre (puzzle or platformer), use free assets, and focus on ONE fun mechanic. Submit something playable, even if small.", "zone": "yellow" },
+      "why": "Game jams teach more about shipping than perfection. A finished small game beats an unfinished ambitious one."
+    },
+    {
+      "id": "R-TIME-03",
+      "module": "timeline_planning",
+      "priority": 2,
+      "if": { "timeline": "medium" },
+      "then": { "timeline_advice": "A semester timeline gives you room to build and iterate. Set 2-week sprint goals. Have a playable prototype by the halfway point and spend the rest polishing.", "zone": "green" },
+      "why": "Structured sprints prevent scope creep. Having a working prototype early gives you time to test and iterate on what's fun."
+    },
+    {
+      "id": "R-TIME-04",
+      "module": "timeline_planning",
+      "priority": 2,
+      "if": { "timeline": "long", "team_size": "solo" },
+      "then": { "timeline_advice": "Long solo projects need discipline. Set a public devlog schedule to stay accountable. Plan version milestones (v0.1 = movement, v0.2 = combat, etc.).", "zone": "yellow" },
+      "why": "Solo long-term projects have high abandonment rates. Public accountability and visible milestones help maintain motivation."
+    },
+    {
+      "id": "R-BUDGET-01",
+      "module": "budget_resources",
+      "priority": 3,
+      "if": { "budget": "limited" },
+      "then": { "budget_advice": "Stick to free tools: Godot (engine), Blender (3D), Aseprite/LibreSprite (2D), Audacity (audio), LMMS (music). Use free asset packs from Kenney.nl and OpenGameArt.", "zone": "green" },
+      "why": "The indie dev ecosystem has excellent free tools. You can build a professional game without spending money on software."
+    },
+    {
+      "id": "R-BUDGET-02",
+      "module": "budget_resources",
+      "priority": 3,
+      "if": { "budget": "moderate" },
+      "then": { "budget_advice": "Invest in: a quality asset pack ($10\u2013$50), sound effects library, and one premium tool (e.g. Aseprite, FL Studio Mobile). Save budget for marketing at launch.", "zone": "green" },
+      "why": "Smart spending on a moderate budget should prioritize quality assets and marketing rather than tools."
+    },
+    {
+      "id": "R-BUDGET-03",
+      "module": "budget_resources",
+      "priority": 3,
+      "if": { "budget": "sufficient", "team_size": "small_team" },
+      "then": { "budget_advice": "Allocate budget across: team compensation (top priority), quality assets, marketing, and platform fees. Consider hiring for your weakest area (art, music, or QA).", "zone": "green" },
+      "why": "With a real budget, the smartest investment is usually people. Hire for your weakness rather than buying more tools."
+    }
+  ]
+}
